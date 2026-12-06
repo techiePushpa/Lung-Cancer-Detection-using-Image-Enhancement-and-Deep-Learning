@@ -154,7 +154,17 @@ and run all cells.
 ---
 
 # 🧠 Model Architecture
+The system follows these steps to classify lung CT scan images:
 
+1. *Image Input:* Load a lung CT scan image from the dataset.
+2. *Image Preprocessing:* Apply CLAHE and brightness adjustment to enhance image visibility.
+3. *Feature Extraction:* Pass the processed image through the CNN layers to extract important features.
+4. *Attention Mechanism:* Highlight relevant image features for classification.
+5. *Classification:* Use the final classification layer to predict one of three categories:
+   - Normal
+   - Benign
+   - Malignant
+6. *Evaluation:* Analyze model performance using accuracy, loss, confusion matrix, precision, recall, sensitivity, and specificity." anywhere but properly
 Input CT Image
 
 ↓
