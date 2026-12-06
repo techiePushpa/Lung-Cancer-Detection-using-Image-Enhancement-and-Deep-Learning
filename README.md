@@ -103,6 +103,7 @@ cd Lung-Cancer-Detection
 Install dependencies
 
 ```bash
+
 pip install -r requirements.txt
 ```
 
@@ -154,7 +155,17 @@ and run all cells.
 ---
 
 # 🧠 Model Architecture
+The system follows these steps to classify lung CT scan images:
 
+1. *Image Input:* Load a lung CT scan image from the dataset.
+2. *Image Preprocessing:* Apply CLAHE and brightness adjustment to enhance image visibility.
+3. *Feature Extraction:* Pass the processed image through the CNN layers to extract important features.
+4. *Attention Mechanism:* Highlight relevant image features for classification.
+5. *Classification:* Use the final classification layer to predict one of three categories:
+   - Normal
+   - Benign
+   - Malignant
+6. *Evaluation:* Analyze model performance using accuracy, loss, confusion matrix, precision, recall, sensitivity, and specificity." anywhere but properly
 Input CT Image
 
 ↓
@@ -310,3 +321,12 @@ Then display them:
 
 ---
 
+## ⚠️ Limitations and Disclaimer
+
+- This project is developed for educational and research purposes only.
+- The model's predictions depend on the dataset used during training and evaluation.
+- The reported accuracy does not guarantee performance on real-world medical CT scans.
+- The system is not intended to replace professional medical diagnosis or radiologist assessment.
+- Further testing on independent datasets and clinical validation are necessary before considering real-world medical applications.
+
+**Note:** This project should not be used to make medical decisions or determine a patient's health condition.
