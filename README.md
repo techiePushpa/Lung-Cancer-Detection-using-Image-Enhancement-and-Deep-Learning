@@ -310,3 +310,12 @@ Then display them:
 
 ---
 
+## ⚠️ Limitations and Disclaimer
+
+- This project is developed for educational and research purposes only.
+- The model's predictions depend on the dataset used during training and evaluation.
+- The reported accuracy does not guarantee performance on real-world medical CT scans.
+- The system is not intended to replace professional medical diagnosis or radiologist assessment.
+- Further testing on independent datasets and clinical validation are necessary before considering real-world medical applications.
+
+**Note:** This project should not be used to make medical decisions or determine a patient's health condition.
